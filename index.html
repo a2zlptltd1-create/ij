@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Runs Itself — Automation Tools for Ecommerce</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <div class="brand">
+        <span class="brand__glyph">◆</span>
+        <span>WORKFLOW NOTES</span>
+      </div>
+      <span class="header-sub">issue 06 — automation</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero wrap">
+      <p class="eyebrow">A Practical Field Guide</p>
+      <h1>What Runs<br>Itself.</h1>
+      <p class="hero-sub">Automation isn't about removing people from the store — it's about removing the store from your every waking hour. Here's what's actually worth wiring up first, and in what order.</p>
+
+      <div class="pipeline" id="pipeline">
+        <div class="pipeline__track">
+          <div class="node" data-node="0">
+            <span class="node__icon">⚡</span>
+            <span class="node__label">Order Placed</span>
+          </div>
+          <div class="wire"><span class="packet" data-packet="0"></span></div>
+          <div class="node" data-node="1">
+            <span class="node__icon">📦</span>
+            <span class="node__label">Stock Synced</span>
+          </div>
+          <div class="wire"><span class="packet" data-packet="1"></span></div>
+          <div class="node" data-node="2">
+            <span class="node__icon">✉️</span>
+            <span class="node__label">Emails Sent</span>
+          </div>
+          <div class="wire"><span class="packet" data-packet="2"></span></div>
+          <div class="node" data-node="3">
+            <span class="node__icon">🚚</span>
+            <span class="node__label">Label Created</span>
+          </div>
+        </div>
+        <p class="pipeline__caption" id="pipelineCaption">Click a step to see what runs behind it, with zero human clicks.</p>
+      </div>
+    </section>
+
+    <!-- ARTICLE -->
+    <article class="wrap article">
+
+      <section class="block">
+        <h2><span class="idx">01</span> Automate the Repeat, Not the Judgment</h2>
+        <p>The rule that keeps automation from backfiring: hand off anything that's the same every time, and keep a human on anything that requires reading a situation. Restocking a bestseller at a fixed threshold is repetition. Deciding whether to refund an angry customer is judgment. Automating the second one is how a "smart" system quietly damages a relationship.</p>
+      </section>
+
+      <section class="block">
+        <h2><span class="idx">02</span> Six Categories Worth Wiring Up</h2>
+        <div class="tool-list">
+
+          <div class="tool-row">
+            <h3>Inventory Sync</h3>
+            <p>Keeps stock counts identical across every channel the moment one sells out somewhere. Without it, overselling is just a matter of time — the first thing that breaks trust with a new customer.</p>
+          </div>
+
+          <div class="tool-row">
+            <h3>Abandoned Cart Recovery</h3>
+            <p>A timed sequence that reaches out after someone leaves without buying. It's less about discounts and more about removing whatever small doubt made them pause — shipping cost, sizing, trust.</p>
+          </div>
+
+          <div class="tool-row">
+            <h3>Order & Shipping Notifications</h3>
+            <p>Confirmation, shipped, out-for-delivery — sent the instant each status changes. This single category quietly kills a huge share of "where's my order" support tickets before they're ever written.</p>
+          </div>
+
+          <div class="tool-row">
+            <h3>Customer Service Triage</h3>
+            <p>A first layer that answers the predictable questions — order status, return policy, sizing — and routes only the genuinely unusual ones to a person. Not a replacement for support, a filter in front of it.</p>
+          </div>
+
+          <div class="tool-row">
+            <h3>Review & UGC Requests</h3>
+            <p>A message sent a set number of days after delivery, timed to when the product has actually been used. Manual versions of this almost never happen consistently — which is exactly why it's worth automating.</p>
+          </div>
+
+          <div class="tool-row">
+            <h3>Bookkeeping Sync</h3>
+            <p>Orders, refunds, and fees flowing straight into accounting software instead of being reconciled by hand at month-end. The payoff isn't visible day to day — it shows up as the founder never dreading their own books.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="block">
+        <h2><span class="idx">03</span> The Order to Build Them In</h2>
+        <div class="callout">
+          <p><strong>Fix what breaks trust before you optimize what saves time.</strong> Inventory sync and shipping notifications come first because getting them wrong loses customers. Review requests and bookkeeping sync come later because getting them wrong just costs you an afternoon.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2><span class="idx">04</span> Where to Keep a Human in the Loop</h2>
+        <p>Refunds above a certain amount, any message that mentions a complaint or a legal word, and anything involving a repeat customer by name — route these to a person, always. Automation should make the predictable 80% invisible so a human has the attention left for the 20% that actually needs one.</p>
+      </section>
+
+      <footer class="article-foot">
+        <p>The best automation is the kind customers never notice — because from where they're standing, someone was simply paying attention.</p>
+      </footer>
+
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
